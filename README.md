@@ -18,7 +18,7 @@ The templates don't contain whole projects. Each project is created with the off
 
 ## Requirements
 
-- Node 24 (`fnm use 24`)
+- Node 26 (`fnm use 26`)
 - pnpm (`brew install pnpm`), see [pnpm](#pnpm)
 - GitHub CLI logged in (`gh auth status`), as long as this repo is private
 - Docker, for `fullstack`
@@ -84,7 +84,7 @@ Rules in every stack:
 - `any` and unused variables/imports are errors
 - TypeScript `strict` and `noUncheckedIndexedAccess`; `verbatimModuleSyntax` everywhere except `nest`
 - VS Code: Prettier formats on save, ESLint fixes on save, auto-imports prefer `@/…`
-- Node 24 via `.nvmrc` and `engines`
+- Node 26 via `.nvmrc` and `engines`
 - pnpm via `packageManager` and `devEngines` (npm is blocked)
 - Accessibility lint rules in `nextjs` and `react-vite` (see [Accessibility](#accessibility))
 - GitHub Actions CI (see below)

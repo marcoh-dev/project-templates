@@ -8,7 +8,7 @@
 
 ## Requirements
 
-- Node.js 24 (see `.nvmrc`, run `fnm use`)
+- Node.js 26 (see `.nvmrc`, run `fnm use`)
 - pnpm (`brew install pnpm`); npm is blocked in this project
 - Docker
 

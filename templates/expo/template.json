@@ -7,7 +7,7 @@
 	"moveToDevDependencies": ["eslint", "eslint-config-expo", "prettier", "eslint-config-prettier"],
 	"package": {
 		"main": "src/index.ts",
-		"engines": { "node": "24.x" },
+		"engines": { "node": "26.x" },
 		"scripts": {
 			"lint": "expo lint",
 			"lint:fix": "expo lint --fix",

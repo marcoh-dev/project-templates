@@ -5,12 +5,12 @@
 		"prettier",
 		"eslint-config-prettier",
 		"prettier-plugin-tailwindcss",
-		"@types/node@^24",
+		"@types/node@^26",
 		"eslint-plugin-jsx-a11y"
 	],
 	"package": {
 		"engines": {
-			"node": "24.x"
+			"node": "26.x"
 		},
 		"scripts": {
 			"lint": "eslint",
