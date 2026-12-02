@@ -17,7 +17,7 @@
 		"test": "pnpm -r --if-present test",
 		"build": "pnpm -r build",
 		"check": "pnpm lint && pnpm format:check && pnpm typecheck",
-		"sync": "git switch main && git pull && pnpm install && pnpm db:up && pnpm --filter backend migration:run",
-		"sync:branch": "git fetch origin && git merge --no-commit origin/main && pnpm install && pnpm db:up && pnpm --filter backend migration:run"
+		"sync": "git switch main && git pull --prune && pnpm install && pnpm db:up && pnpm --filter backend migration:run",
+		"sync:branch": "git fetch --prune origin && git merge --no-commit origin/main && pnpm install && pnpm db:up && pnpm --filter backend migration:run"
 	}
 }

@@ -23,8 +23,8 @@
 			"format:check": "prettier --check .",
 			"typecheck": "tsc --noEmit",
 			"check": "pnpm lint && pnpm format:check && pnpm typecheck",
-			"sync": "git switch main && git pull && pnpm install",
-			"sync:branch": "git fetch origin && git merge --no-commit origin/main && pnpm install"
+			"sync": "git switch main && git pull --prune && pnpm install",
+			"sync:branch": "git fetch --prune origin && git merge --no-commit origin/main && pnpm install"
 		}
 	}
 }

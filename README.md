@@ -70,7 +70,7 @@ pnpm format        # Prettier, write
 pnpm format:check  # Prettier, check only
 pnpm typecheck     # tsc (Next.js generates its types first with next typegen)
 pnpm check         # lint + format:check + typecheck
-pnpm sync          # switch to main, pull, install dependencies
+pnpm sync          # switch to main, pull (prunes deleted remote branches), install dependencies
 pnpm sync:branch   # merge main into the current branch (without committing), install dependencies
 ```
 

@@ -35,8 +35,8 @@
 			"check": "pnpm lint && pnpm format:check && pnpm typecheck",
 			"test": "vitest run --passWithNoTests",
 			"test:watch": "vitest",
-			"sync": "git switch main && git pull && pnpm install",
-			"sync:branch": "git fetch origin && git merge --no-commit origin/main && pnpm install"
+			"sync": "git switch main && git pull --prune && pnpm install",
+			"sync:branch": "git fetch --prune origin && git merge --no-commit origin/main && pnpm install"
 		}
 	}
 }

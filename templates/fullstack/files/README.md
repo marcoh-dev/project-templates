@@ -43,7 +43,7 @@ pnpm typecheck     # tsc in both workspaces
 pnpm check         # lint + format:check + typecheck
 pnpm test          # unit tests
 pnpm build         # build both workspaces
-pnpm sync          # switch to main, pull, install, start the database, run migrations
+pnpm sync          # switch to main, pull (prunes deleted remote branches), install, start the database, run migrations
 pnpm sync:branch   # merge main into the current branch (without committing), then the same
 ```
 
